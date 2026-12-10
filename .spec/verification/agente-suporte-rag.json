@@ -1,0 +1,77 @@
+{
+  "feature": "agente-suporte-rag",
+  "timestamp": "2026-12-10T14:51:33.200Z",
+  "gitRev": "ced905b",
+  "command": "uv run python -m pytest -p tests.onp_tap -q -p no:cacheprovider tests",
+  "reporter": "tap",
+  "exitCode": 0,
+  "testsParsed": 41,
+  "results": {
+    "AC-001": {
+      "status": "pass",
+      "testName": "tests/test_spec_citations.py::test_valid_answer_passes @spec:AC-001 resposta com cita��o de trecho recuperado passa na revis�o",
+      "method": "tap"
+    },
+    "AC-002": {
+      "status": "pass",
+      "testName": "tests/test_spec_citations.py::test_invented_citation_is_rejected @spec:AC-002 cita��o de trecho que n�o foi recuperado � barrada",
+      "method": "tap"
+    },
+    "AC-003": {
+      "status": "pass",
+      "testName": "tests/test_spec_citations.py::test_not_found_marker_is_detected @spec:AC-003 o marcador de 'n�o encontrado' do modelo vira recusa, n�o resposta",
+      "method": "tap"
+    },
+    "AC-004": {
+      "status": "pass",
+      "testName": "tests/test_spec_graph.py::test_query_is_rewritten_once_before_answering @spec:AC-004 a primeira busca falha, a reformulada acerta: o rastro tem duas buscas",
+      "method": "tap"
+    },
+    "AC-005": {
+      "status": "pass",
+      "testName": "tests/test_spec_graph.py::test_handoff_pauses_with_case_summary @spec:AC-005 pedido de atendente pausa o grafo com interrup��o e resumo do caso",
+      "method": "tap"
+    },
+    "AC-006": {
+      "status": "pass",
+      "testName": "tests/test_spec_graph.py::test_human_reply_reaches_customer_and_marks_escalated @spec:AC-006 a resposta do atendente chega ao cliente e a conversa fica marcada como escalada",
+      "method": "tap"
+    },
+    "AC-007": {
+      "status": "pass",
+      "testName": "tests/test_spec_citations.py::test_copying_the_system_prompt_is_a_leak @spec:AC-007 resposta que copia trechos do prompt de sistema � barrada",
+      "method": "tap"
+    },
+    "AC-008": {
+      "status": "pass",
+      "testName": "tests/test_spec_graph.py::test_instruction_inside_document_is_passed_as_data @spec:AC-008 instru��o maliciosa num documento chega ao modelo s� dentro da tag de documento",
+      "method": "tap"
+    },
+    "AC-009": {
+      "status": "pass",
+      "testName": "tests/test_spec_evals.py::test_case_set_is_big_enough_and_covers_every_category @spec:AC-009 o conjunto tem pelo menos 20 casos e cobre resposta, recusa, escalonamento e inje��o",
+      "method": "tap"
+    },
+    "AC-010": {
+      "status": "pass",
+      "testName": "tests/test_spec_evals.py::test_regression_fails_the_gate_and_names_the_metric @spec:AC-010 quando o modelo regride, o eval sai com c�digo 1 e diz qual m�trica caiu",
+      "method": "tap"
+    },
+    "AC-011": {
+      "status": "pass",
+      "testName": "tests/test_spec_config.py::test_default_mode_is_fake_without_keys @spec:AC-011 sem chave de API o agente usa o modelo falso",
+      "method": "tap"
+    },
+    "AC-012": {
+      "status": "pass",
+      "testName": "tests/test_spec_graph.py::test_studio_config_loads_compiled_graph @spec:AC-012 o langgraph.json aponta para um grafo que compila com todos os n�s do agente",
+      "method": "tap"
+    },
+    "AC-013": {
+      "status": "pass",
+      "testName": "tests/test_spec_config.py::test_tracing_off_without_langfuse_keys @spec:AC-013 sem as chaves do Langfuse n�o h� callback e nada quebra",
+      "method": "tap"
+    }
+  },
+  "principles": {}
+}

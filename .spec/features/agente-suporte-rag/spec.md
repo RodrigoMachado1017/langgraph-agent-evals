@@ -124,7 +124,7 @@ Como engenheiro, quero ligar o rastreamento das execuções só com variáveis d
 - WhatsApp ou qualquer canal de mensagem real: a interface é o LangGraph Studio (decisão do dono do produto).
 - API HTTP própria (FastAPI) e imagem Docker.
 - Embeddings e banco vetorial.
-- Qualquer código, dado ou segredo do Radar de Repasse ou da Megan.
+- Qualquer código, dado ou segredo de projetos privados do autor ou de clientes.
 
 ## Suposições
 

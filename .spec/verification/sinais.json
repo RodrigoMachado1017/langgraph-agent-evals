@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "sinais": {
+    "ARQUIVO_INEXISTENTE::agente-suporte-rag::T-001": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "agente-suporte-rag",
+      "ref": "T-001",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.800Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TASK::agente-suporte-rag::AC-003": {
+      "codigo": "AC_SEM_TASK",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-003",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TASK::agente-suporte-rag::AC-004": {
+      "codigo": "AC_SEM_TASK",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-004",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TASK::agente-suporte-rag::AC-005": {
+      "codigo": "AC_SEM_TASK",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-005",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TASK::agente-suporte-rag::AC-006": {
+      "codigo": "AC_SEM_TASK",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-006",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TASK::agente-suporte-rag::AC-007": {
+      "codigo": "AC_SEM_TASK",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-007",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TASK::agente-suporte-rag::AC-008": {
+      "codigo": "AC_SEM_TASK",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-008",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TASK::agente-suporte-rag::AC-009": {
+      "codigo": "AC_SEM_TASK",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-009",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TASK::agente-suporte-rag::AC-010": {
+      "codigo": "AC_SEM_TASK",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-010",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TASK::agente-suporte-rag::AC-011": {
+      "codigo": "AC_SEM_TASK",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-011",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TASK::agente-suporte-rag::AC-012": {
+      "codigo": "AC_SEM_TASK",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-012",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TASK::agente-suporte-rag::AC-013": {
+      "codigo": "AC_SEM_TASK",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-013",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-001": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-001",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-002": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-002",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-003": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-003",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-004": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-004",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-005": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-005",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-006": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-006",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-007": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-007",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-008": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-008",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-009": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-009",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-010": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-010",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-011": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-011",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-012": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-012",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "AC_SEM_TESTE::agente-suporte-rag::AC-013": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "agente-suporte-rag",
+      "ref": "AC-013",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "GLOB_SEM_ARQUIVOS::—::P-002": {
+      "codigo": "GLOB_SEM_ARQUIVOS",
+      "feature": "—",
+      "ref": "P-002",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "GLOB_SEM_ARQUIVOS::—::P-003": {
+      "codigo": "GLOB_SEM_ARQUIVOS",
+      "feature": "—",
+      "ref": "P-003",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "VERIFICACAO_MALFORMADA::—::P-003": {
+      "codigo": "VERIFICACAO_MALFORMADA",
+      "feature": "—",
+      "ref": "P-003",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "GLOB_SEM_ARQUIVOS::—::P-004": {
+      "codigo": "GLOB_SEM_ARQUIVOS",
+      "feature": "—",
+      "ref": "P-004",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    },
+    "VERIFICACAO_MALFORMADA::—::P-004": {
+      "codigo": "VERIFICACAO_MALFORMADA",
+      "feature": "—",
+      "ref": "P-004",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-10T14:24:29.801Z",
+      "ultimaVez": "2026-12-10T14:24:29.801Z",
+      "gitRev": null
+    }
+  }
+}

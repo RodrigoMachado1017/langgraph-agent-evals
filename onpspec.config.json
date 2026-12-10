@@ -1,0 +1,10 @@
+{
+  "testCommand": "uv run python -m pytest -p tests.onp_tap -q -p no:cacheprovider tests",
+  "reporter": "tap",
+  "testGlobs": [
+    "tests/test_spec_*.py"
+  ],
+  "srcGlobs": [
+    "src/**"
+  ]
+}

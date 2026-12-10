@@ -1,0 +1,173 @@
+{
+  "runId": "langgraph-agent-evals-agente-suporte-rag-mxhnuwlv",
+  "feature": "agente-suporte-rag",
+  "agent": "claude",
+  "modo": "sequencial",
+  "paralelizar": null,
+  "modeloForcado": null,
+  "esforcoForcado": null,
+  "geradoEm": "2026-12-10 14:37",
+  "branchTrabalho": "spec/agente-suporte-rag",
+  "baseDir": ".spec/features/agente-suporte-rag",
+  "specDir": ".spec",
+  "repoName": "langgraph-agent-evals",
+  "logsDir": "../onp-worktrees/langgraph-agent-evals-agente-suporte-rag-logs",
+  "ondas": [],
+  "faixas": [],
+  "sequenciais": [
+    {
+      "id": "T-001",
+      "titulo": "Projeto base, configuração e plugin de prova",
+      "modelo": "claude-sonnet-5-5",
+      "esforco": "medium",
+      "arquivos": [
+        "pyproject.toml",
+        ".env.example",
+        ".gitignore",
+        "src/support_agent/__init__.py",
+        "src/support_agent/config.py",
+        "tests/__init__.py",
+        "tests/onp_tap.py",
+        "tests/conftest.py",
+        "tests/test_spec_config.py"
+      ],
+      "refs": [
+        "US-007",
+        "AC-011",
+        "AC-013"
+      ]
+    },
+    {
+      "id": "T-002",
+      "titulo": "Base de conhecimento Nimbus e busca BM25",
+      "modelo": "claude-sonnet-5-5",
+      "esforco": "medium",
+      "arquivos": [
+        "kb/nimbus/primeiros-passos.md",
+        "kb/nimbus/variaveis-de-ambiente.md",
+        "kb/nimbus/deploy.md",
+        "kb/nimbus/dominios.md",
+        "kb/nimbus/logs.md",
+        "kb/nimbus/banco-de-dados.md",
+        "kb/nimbus/faturamento.md",
+        "kb/nimbus/limites.md",
+        "src/support_agent/kb.py",
+        "src/support_agent/retrieval.py",
+        "tests/test_spec_retrieval.py"
+      ],
+      "refs": [
+        "US-001",
+        "AC-001",
+        "AC-004"
+      ]
+    },
+    {
+      "id": "T-003",
+      "titulo": "Porta do LLM, adaptadores e prompts",
+      "modelo": "claude-sonnet-5-5",
+      "esforco": "medium",
+      "arquivos": [
+        "src/support_agent/llm.py",
+        "src/support_agent/prompts.py",
+        "tests/test_spec_prompts.py"
+      ],
+      "refs": [
+        "US-004",
+        "AC-007",
+        "AC-008",
+        "AC-011"
+      ]
+    },
+    {
+      "id": "T-004",
+      "titulo": "Citações e revisão da resposta",
+      "modelo": "claude-sonnet-5-5",
+      "esforco": "medium",
+      "arquivos": [
+        "src/support_agent/citations.py",
+        "tests/test_spec_citations.py"
+      ],
+      "refs": [
+        "US-001",
+        "AC-001",
+        "AC-002",
+        "AC-007"
+      ]
+    },
+    {
+      "id": "T-005",
+      "titulo": "Grafo LangGraph e configuração do Studio",
+      "modelo": "claude-sonnet-5-5",
+      "esforco": "medium",
+      "arquivos": [
+        "src/support_agent/graph.py",
+        "langgraph.json",
+        "tests/test_spec_graph.py"
+      ],
+      "refs": [
+        "US-001",
+        "US-002",
+        "US-003",
+        "US-004",
+        "US-006",
+        "AC-001",
+        "AC-002",
+        "AC-003",
+        "AC-004",
+        "AC-005",
+        "AC-006",
+        "AC-007",
+        "AC-008",
+        "AC-012"
+      ]
+    },
+    {
+      "id": "T-006",
+      "titulo": "Evals com relatório e limites",
+      "modelo": "claude-sonnet-5-5",
+      "esforco": "medium",
+      "arquivos": [
+        "src/support_agent/evals.py",
+        "evals/cases.jsonl",
+        "evals/thresholds.json",
+        "tests/test_spec_evals.py"
+      ],
+      "refs": [
+        "US-005",
+        "AC-009",
+        "AC-010",
+        "AC-011"
+      ]
+    },
+    {
+      "id": "T-007",
+      "titulo": "CI e eval sob demanda no GitHub Actions",
+      "modelo": "claude-sonnet-5-5",
+      "esforco": "medium",
+      "arquivos": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/eval-real.yml"
+      ],
+      "refs": [
+        "US-005",
+        "AC-011"
+      ]
+    },
+    {
+      "id": "T-008",
+      "titulo": "README em inglês com diagrama e números do eval",
+      "modelo": "claude-sonnet-5-5",
+      "esforco": "medium",
+      "arquivos": [
+        "README.md",
+        "docs/architecture.md"
+      ],
+      "refs": [
+        "US-006",
+        "AC-012"
+      ]
+    }
+  ],
+  "concluidas": [],
+  "avisos": []
+}

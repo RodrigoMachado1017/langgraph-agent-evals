@@ -24,7 +24,7 @@ Regras:
 6. Responda em português, em no máximo 4 frases."""
 
 REWRITE_PROMPT = """Reescreva a pergunta do cliente como uma consulta de busca curta para a
-documentação técnico do Nimbus, usando os termos técnicos prováveis (ex.: "variável de
+documentação técnica do Nimbus, usando os termos técnicos prováveis (ex.: "variável de
 ambiente", "deploy", "healthcheck", "plano", "domínio"). Responda só com a consulta."""
 
 NOT_FOUND_MARKER = "NAO_ENCONTRADO"

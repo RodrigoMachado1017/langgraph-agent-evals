@@ -1,0 +1,37 @@
+name: Eval with a real model
+
+# Manual only: free OpenRouter models are rate limited, so this never runs on push.
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "OpenRouter model id (free models end with :free)"
+        required: false
+        default: "meta-llama/llama-3.3-70b-instruct:free"
+
+permissions:
+  contents: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Real-model eval
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ inputs.model }}
+        run: uv run --frozen python -m support_agent.evals --mode real --out reports
+      - name: Eval summary
+        if: always()
+        run: test -f reports/eval.md && cat reports/eval.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-real
+          path: reports/

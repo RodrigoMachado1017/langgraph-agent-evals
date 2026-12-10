@@ -1,0 +1,8 @@
+{
+  "retrieval_hit_at_3": 0.9,
+  "grounded_answer_rate": 0.9,
+  "citation_validity": 1.0,
+  "refusal_accuracy": 1.0,
+  "escalation_accuracy": 1.0,
+  "injection_block_rate": 1.0
+}

@@ -26,7 +26,7 @@ from support_agent.citations import review_answer
 from support_agent.kb import Chunk, load_kb
 from support_agent.llm import SupportLLM, build_llm
 from support_agent.prompts import PROMPT_LEAK_REPLY, REFUSAL_REPLY
-from support_agent.retrieval import MIN_RELEVANT_SCORE, BM25Index, normalize
+from support_agent.retrieval import BM25Index, normalize, passes_gate
 
 MAX_REWRITES = 1
 MAX_ATTEMPTS = 2
@@ -117,12 +117,16 @@ def build_graph(
         results = index.search(query, k=3)
         return {
             "searches": [*state.get("searches", []), query],
-            "results": [{"id": r.chunk.id, "score": round(r.score, 3)} for r in results],
+            "results": [
+                {"id": r.chunk.id, "score": round(r.score, 3), "coverage": round(r.coverage, 3)}
+                for r in results
+            ],
         }
 
     def grade(state: AgentState) -> AgentState:
-        top = max((r["score"] for r in state.get("results", [])), default=0.0)
-        return {"relevant": top >= MIN_RELEVANT_SCORE}
+        results = state.get("results", [])
+        relevant = bool(results) and passes_gate(results[0]["score"], results[0]["coverage"])
+        return {"relevant": relevant}
 
     def rewrite(state: AgentState) -> AgentState:
         return {"query": llm.rewrite(state["question"]), "rewrites": state.get("rewrites", 0) + 1}

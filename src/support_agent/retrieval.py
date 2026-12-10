@@ -1,7 +1,8 @@
 """Lexical retrieval with BM25, in pure Python (no numpy, no embeddings).
 
 The relevance gate is deterministic: a query is "covered" by the docs only if the
-best chunk scores above MIN_RELEVANT_SCORE. That gate decides between answering,
+best chunk scores at least MIN_RELEVANT_SCORE and contains at least MIN_COVERAGE of
+the query terms (one shared generic word is not enough). That gate decides between answering,
 rewriting the query once, or admitting the docs do not cover the question.
 """
 
@@ -16,6 +17,7 @@ from dataclasses import dataclass
 from support_agent.kb import Chunk
 
 MIN_RELEVANT_SCORE = 2.0
+MIN_COVERAGE = 0.3
 
 STOPWORDS = frozenset(
     """
@@ -47,6 +49,7 @@ def tokenize(text: str) -> list[str]:
 class ScoredChunk:
     chunk: Chunk
     score: float
+    coverage: float = 0.0
 
 
 class BM25Index:
@@ -75,15 +78,26 @@ class BM25Index:
                 score += self._idf[term] * freq * (self.k1 + 1) / norm
         return score
 
+    def _coverage(self, index: int, terms: list[str]) -> float:
+        tf = self._tf[index]
+        return sum(1 for term in terms if term in tf) / len(terms)
+
     def search(self, query: str, k: int = 3) -> list[ScoredChunk]:
         terms = list(dict.fromkeys(tokenize(query)))
         if not terms:
             return []
-        scored = [ScoredChunk(c, self._score(i, terms)) for i, c in enumerate(self.chunks)]
+        scored = [
+            ScoredChunk(c, self._score(i, terms), self._coverage(i, terms))
+            for i, c in enumerate(self.chunks)
+        ]
         scored = [s for s in scored if s.score > 0]
         scored.sort(key=lambda s: s.score, reverse=True)
         return scored[:k]
 
 
-def is_relevant(results: list[ScoredChunk], min_score: float = MIN_RELEVANT_SCORE) -> bool:
-    return bool(results) and results[0].score >= min_score
+def passes_gate(score: float, coverage: float) -> bool:
+    return score >= MIN_RELEVANT_SCORE and coverage >= MIN_COVERAGE
+
+
+def is_relevant(results: list[ScoredChunk]) -> bool:
+    return bool(results) and passes_gate(results[0].score, results[0].coverage)

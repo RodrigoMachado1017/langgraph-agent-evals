@@ -48,3 +48,10 @@ def test_rewritten_query_recovers_relevance(index):
     rewritten = index.search("variável secreta chave de api senha")
     assert is_relevant(rewritten)
     assert rewritten[0].chunk.id == "variaveis-de-ambiente#variaveis-secretas"
+
+
+def test_one_shared_generic_word_is_not_enough(index):
+    """@spec:AC-003 pergunta fora do escopo que só divide uma palavra genérica com a base não passa no filtro"""
+    results = index.search("me passa uma receita de bolo de cenoura")
+    assert results and results[0].coverage < 0.3
+    assert not is_relevant(results)

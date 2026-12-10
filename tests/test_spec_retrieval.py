@@ -21,7 +21,10 @@ def test_chunk_ids_are_file_and_section():
 @pytest.mark.parametrize(
     ("question", "expected"),
     [
-        ("como defino uma variável de ambiente?", "variaveis-de-ambiente#definir-uma-variavel-de-ambiente"),
+        (
+            "como defino uma variável de ambiente?",
+            "variaveis-de-ambiente#definir-uma-variavel-de-ambiente",
+        ),
         ("quanto custa o plano pro", "faturamento#planos-disponiveis"),
         ("quero voltar a versão anterior", "deploy#voltar-para-uma-versao-anterior"),
         ("por quanto tempo ficam os logs", "logs#por-quanto-tempo-os-logs-ficam-guardados"),

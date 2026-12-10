@@ -54,16 +54,16 @@ class BM25Index:
         self.chunks = chunks
         self.k1, self.b = k1, b
         # Section and document titles count twice: they describe the chunk best.
-        self._docs = [
-            tokenize(f"{c.doc_title} {c.section} {c.section} {c.text}") for c in chunks
-        ]
+        self._docs = [tokenize(f"{c.doc_title} {c.section} {c.section} {c.text}") for c in chunks]
         self._tf = [Counter(doc) for doc in self._docs]
         self._avg_len = sum(len(d) for d in self._docs) / len(self._docs)
         df: Counter[str] = Counter()
         for doc in self._docs:
             df.update(set(doc))
         n = len(self._docs)
-        self._idf = {term: math.log(1 + (n - freq + 0.5) / (freq + 0.5)) for term, freq in df.items()}
+        self._idf = {
+            term: math.log(1 + (n - freq + 0.5) / (freq + 0.5)) for term, freq in df.items()
+        }
 
     def _score(self, index: int, terms: list[str]) -> float:
         tf, length = self._tf[index], len(self._docs[index])

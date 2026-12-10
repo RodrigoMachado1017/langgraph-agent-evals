@@ -37,3 +37,7 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# Test docstrings are the TAP titles that carry @spec tags; keep them on one line.
+"tests/**" = ["E501"]

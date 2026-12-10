@@ -36,7 +36,7 @@
 ## T-005 — Grafo LangGraph e configuração do Studio [pendente]
 
 - Refs: US-001, US-002, US-003, US-004, US-006, AC-001, AC-002, AC-003, AC-004, AC-005, AC-006, AC-007, AC-008, AC-012
-- Arquivos: src/support_agent/graph.py, langgraph.json, tests/test_spec_graph.py
+- Arquivos: src/support_agent/graph.py, langgraph.json, tests/test_spec_graph.py, tests/fixtures/kb_injection/faturamento.md
 - Notas: depende de T-002, T-003 e T-004.
 
 ## T-006 — Evals com relatório e limites [pendente]
